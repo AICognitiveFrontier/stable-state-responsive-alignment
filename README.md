@@ -18,7 +18,7 @@ contributions from a human user and an artificial
 intelligence model.
 
 Its conceptual foundations are connected to the
-AI Systems Literacy™ discipline, which establishes
+AI Systems Literacy™ (https://catchproof.square.site/ai-systems-literacy) discipline, which establishes
 the importance of understanding AI systems through
 their actual architectures, constraints, behavioral
 properties, and human interpretive consequences.
@@ -27,7 +27,7 @@ properties, and human interpretive consequences.
 
 ### AI–Human Collaboration as an Emergent System
 
-The AI Systems Literacy™ Manifesto establishes a
+The AI Systems Literacy™ Manifesto (https://catchproof.square.site/ai-systems-literacy-manifesto) establishes a
 foundational principle:
 
 "AI–human collaboration is not divisible into parts.
